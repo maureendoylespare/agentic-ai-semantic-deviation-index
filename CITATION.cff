@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the specification."
+title: "Agentic AI Semantic Deviation Index - A Reference Specification with a Working Python Implementation"
+version: "0.1.0"
+date-released: 2026-07-20
+license: CC-BY-4.0
+repository-code: "https://github.com/maureendoylespare/agentic-ai-semantic-deviation-index"
+doi: "10.5281/zenodo.21477665"
+url: "https://www.researchgate.net/publication/410667953_Agentic_AI_Semantic_Deviation_Index_-_A_Reference_Specification_with_a_Working_Python_Implementation"
+authors:
+  - family-names: "Doyle-Spare"
+    given-names: "Maureen"
+    orcid: "https://orcid.org/0009-0009-6655-1394"
+    affiliation: "Doyle-Spare Research, USA"
+keywords:
+  - "Agentic AI"
+  - "Agentic AI governance"
+  - "Semantic Deviation Index"
+  - "runtime governance"
+  - "reasoning layer"
+  - "multi-agent systems"
+references:
+  - type: generic
+    title: "Agentic AI Systems Governance: A Runtime Reference Architecture for the Reasoning Layer and the Semantic Control Plane in Regulated Financial Institutions"
+    authors:
+      - family-names: "Doyle-Spare"
+        given-names: "Maureen"
+    identifiers:
+      - type: doi
+        value: "10.5281/zenodo.20749051"
+  - type: article
+    title: "The Semantic Deviation Index (SDI): A Runtime Measurement Standard for the Governance of Agentic AI in Financial Services"
+    authors:
+      - family-names: "Doyle-Spare"
+        given-names: "Maureen"
+    identifiers:
+      - type: other
+        value: "SSRN 6531238"
