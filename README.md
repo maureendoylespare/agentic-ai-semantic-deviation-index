@@ -38,6 +38,15 @@ python -m examples.framework_agnostic.run
 
 ## Start here
 
+### Research corpus navigation
+
+- [Construct Registry](CONSTRUCT_REGISTRY.md) — Canonical index of named constructs, their architectural roles, relationships, and research provenance.
+- [Research & Architecture Map](RESEARCH_ARCHITECTURE_MAP.md) — Maps the seven research streams to the canonical runtime governance architecture.
+- [Citation & Attribution Guide](CITATION_AND_ATTRIBUTION_GUIDE.md) — Routes readers to the appropriate research, architectural, specification, and repository sources for citation and attribution.
+
+### SDI specification and implementation
+
+
 - [Agentic AI Semantic Deviation Index reference specification and Python implementation (PDF)](Agentic%20AI%20Semantic%20Deviation%20Index%20-%20A%20Reference%20Specification%20with%20a%20Working%20Python%20Implementation.pdf)
 - [Editable Semantic Deviation Index specification (DOCX)](Agentic%20AI%20Semantic%20Deviation%20Index%20-%20A%20Reference%20Specification%20with%20a%20Working%20Python%20Implementation.docx)
 - [Exact-rational SDI reference implementation](sdi.py)
