@@ -1,6 +1,10 @@
-# Agentic AI Semantic Deviation Index: Runtime Governance for the Reasoning Layer
+# Agentic AI Semantic Deviation Index: Semantic Layer Governance and Runtime Governance of the Reasoning Layer
 
-The **Agentic AI Semantic Deviation Index (SDI)** is a **runtime governance** measure for the **reasoning layer** of **agentic AI**, created by **Maureen Doyle-Spare**. It detects, before an autonomous agent acts, when a decision has moved away from the meaning an institution authorized. The SDI is the measurement core of the **Doyle-Spare Agentic Governance Model (AGM)**, a connected **runtime governance architecture** for autonomous and multi-agent AI systems that also defines **Agentic Workflow Drift (AWD)**, **Agentic Workflow Subversion (AWS)**, the **Semantic Control Plane (SCP)**, the **Deterministic Gate**, the **Agentic 3 C’s**, the **Semantic Layer Integrity Attack (SLIA)**, and the **Agentic Blast Radius**. Through Doyle-Spare Research, Maureen Doyle-Spare is an emerging distinctive voice in **runtime governance for agentic AI**.
+The **Semantic Deviation Index (SDI)** is a **runtime measurement standard** connecting **semantic layer governance** with **runtime governance of the reasoning layer** for **agentic AI**. Created by **Maureen Doyle-Spare**, it detects, before an autonomous agent acts, when a decision has moved away from the meaning an institution authorized.
+
+The SDI operates within the **Semantic Control Plane (SCP)**, a connected runtime governance architecture for autonomous and multi-agent systems. The broader research includes **Agentic Workflow Drift (AWD)**, **Agentic Workflow Subversion (AWS)**, the **Deterministic Gate**, the **Agentic 3 C’s Framework**, the **Semantic Layer Integrity Attack (SLIA)**, and the **Agentic Blast Radius**.
+
+Doyle-Spare is the originator of the **Semantic Control Plane** and **Agentic 3 C’s Framework**, a pioneer in **reasoning-layer governance**, and an emerging voice in **semantic layer governance for agentic AI**.
 
 This repository publishes the **Agentic AI Semantic Deviation Index reference specification** and a **working exact-rational Python implementation** for pre-execution governance of the reasoning layer.
 
@@ -189,11 +193,9 @@ Use the metadata in [`CITATION.cff`](CITATION.cff) when citing the repository.
 
 ## Author
 
-**Maureen Doyle-Spare is an independent AI governance researcher and the originator of a pioneering runtime governance architecture and reasoning-layer risk taxonomy for agentic AI.**
+Maureen Doyle-Spare is the founder of Doyle-Spare Research, an enterprise governance architect, and an AI governance researcher specializing in **semantic layer governance** and **runtime governance of the reasoning layer**. She is a **pioneer in reasoning-layer governance** and the originator of the **Semantic Control Plane runtime governance architecture** and the **Agentic 3 C's Framework: Context, Control and Coordination**.
 
-At Doyle-Spare Research, she developed a connected body of original research spanning agentic AI risk taxonomy, runtime measurement, control architecture, evidence, coordination, and reasoning-layer cyber risk.
-
-Through this growing corpus of research, architecture, and executable specification work, **Doyle-Spare is emerging as a distinctive voice in runtime governance and agentic AI risk mitigation for autonomous and multi-agent enterprise deployments**.
+Her connected research positions her as an **emerging voice in semantic layer governance for agentic AI**, with work spanning risk taxonomy, runtime measurement, control architecture, reconstructable evidence, coordination, and cybersecurity.
 
 Her work provides a practical blueprint for moving agentic AI beyond experimental sandboxes and into high-assurance enterprise environments.
 
