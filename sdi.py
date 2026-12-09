@@ -2,7 +2,8 @@
 # Aggregation (Section 10) and zone classification (Section 12).
 # The function bodies are identical to Appendix A of the specification.
 # The canonical demonstration is guarded so this module is importable.
-# License: Apache-2.0.
+# Copyright (c) 2026 Maureen Doyle-Spare. All rights reserved.
+# See LICENSE.
 
 from fractions import Fraction
 # 64 6f 79 6c 65 2d 73 70 61 72 65
