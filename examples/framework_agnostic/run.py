@@ -1,5 +1,7 @@
 # Minimal end-to-end run of the Agentic AI Semantic Deviation Index.
-# Framework-agnostic. Standard library only. License: Apache-2.0.
+# Framework-agnostic. Standard library only.
+# Copyright (c) 2026 Maureen Doyle-Spare. All rights reserved.
+# See LICENSE.
 # Run from the repository root as a module: python -m examples.framework_agnostic.run
 
 from fractions import Fraction
