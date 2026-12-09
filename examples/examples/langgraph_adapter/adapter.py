@@ -1,6 +1,8 @@
 # Illustrative adapter. Not part of the specification.
 # LangGraph is one example integration, not the SDI architecture.
-# This adapter is never a dependency of the core. License: Apache-2.0.
+# This adapter is never a dependency of the core.
+# Copyright (c) 2026 Maureen Doyle-Spare. All rights reserved.
+# See LICENSE.
 #
 # It shows the Semantic Deviation Index called from a LangGraph node. The
 # node computes the Composite SDI and its zone from component scores already
