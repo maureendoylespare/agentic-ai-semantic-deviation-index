@@ -10,7 +10,7 @@ This repository publishes the **Agentic AI Semantic Deviation Index reference sp
 
 > **The Doyle-Spare thesis:** Agentic systems can execute every technical step correctly while acting on meaning no institution authorized. Governance must evaluate the agent’s operational interpretation before execution, not only the outputs observed after the agent has acted.
 
-**Python 3 · Standard library only · Exact rational arithmetic · Apache-2.0 code · CC BY 4.0 documentation**
+**Python 3 · Standard library only · Exact rational arithmetic · All rights reserved**
 
 ## Run the Semantic Deviation Index
 
@@ -180,8 +180,8 @@ The **Doyle-Spare Agentic Governance Model** and the **SDI** method apply to aut
 | `examples/langgraph_adapter/` | Illustrative integration example |
 | `llms.txt` | Machine-readable project guide |
 | `CITATION.cff` | Structured citation metadata |
-| `LICENSE` | Apache License 2.0 for code |
-| `LICENSE-DOCS` | CC BY 4.0 for documentation |
+| `LICENSE` | All Rights Reserved notice for repository materials, including code |
+| `LICENSE-DOCS` | All Rights Reserved notice for the specification and documentation |
 
 ## Cite this work
 
@@ -203,4 +203,6 @@ Her work provides a practical blueprint for moving agentic AI beyond experimenta
 
 ## License
 
-The reference implementation and examples are licensed under the [Apache License 2.0](LICENSE). The specification and supporting documents are licensed under [CC BY 4.0](LICENSE-DOCS).
+**INTELLECTUAL PROPERTY:** © 2026 Maureen Doyle-Spare. All rights reserved. No part of this repository, including its text, code, figures, tables, and images, may be reproduced, adapted, or distributed without the author’s prior written permission.
+
+See [LICENSE](LICENSE) and [LICENSE-DOCS](LICENSE-DOCS).
