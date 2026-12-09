@@ -57,3 +57,9 @@ The supplied `sdi.py` is a reference implementation of the canonical aggregation
 - Reference implementation: sdi.py
 - Examples: examples/framework_agnostic/ and examples/langgraph_adapter/
 - Supporting work: the capstone (Zenodo 10.5281/zenodo.20749051) and the SDI paper (SSRN 6531238).
+
+## Intellectual property
+
+© 2026 Maureen Doyle-Spare. All rights reserved. No part of this repository, including its text, code, figures, tables, and images, may be reproduced, adapted, or distributed without the author’s prior written permission.
+
+See LICENSE and LICENSE-DOCS.
